@@ -1,0 +1,39 @@
+{
+  "decoding_comparison": {
+    "Ang mga estudyante sa Cebu": {
+      "greedy": "Ang mga estudyante sa Cebu City .\n\nAng mga kaso nga nagkadawat sa mga kaso nga nagkadawat sa mga kaso nga nagkadawat sa mga kaso nga nagkadawat",
+      "top_k": "Ang mga estudyante sa Cebu City , abunay ang pagpahigayon sa mga klasuk-an pang inahan sa ilang kaso sa ilang mga magsyo nga nahuman nga nga nagtima aron matang panahon , nga",
+      "nucleus": "Ang mga estudyante sa Cebu City ug Nacantino , MBCU , nagpuyo sa ilang mga gihapas ang mga gihapasan sa pagpuyo sa P1 million milyones sa Kegas City ( U.S. ) . Matud",
+      "beam": "Ang mga estudyante sa Cebu City .\n\nGipasabot nga gipasabot nga gipasabot nga gipasabot nga gipasabot nga gipasabot nga gipasabot nga gipasabot nga"
+    },
+    "Nagsugod na ang": {
+      "greedy": "Nagsugod na ang mga kapulisan sa mga kapulisan sa mga kapulisan sa mga kapulisan sa mga kapulisan sa mga kapulisan sa mga kapulisan sa mga kapulisan sa mga kap",
+      "top_k": "Nagsugod na ang mga kaligayan kini sa kaligayan .\n\nAng dakbayan sa pagkamong Biyernes , Feb., 10 , 2023 , ang buntag niadtong March 26 , 2023 , ug ang gihimong m",
+      "nucleus": "Nagsugod na ang mga dakbayan sa buntag niadtong Nov. 12 .\n\nAng dakbayan nga niadtong Konz , Jan. 7 , 2023 , ang luwas sa nagsugod niini sa kapulisan sa mga",
+      "beam": "Nagsugod na ang kapulisan sa mga kapulisan nga mga kapulisan nga mga kapulisan nga mga kapulisan nga mga kapulisan nga mga kapulisan nga mga kapulisan n"
+    },
+    "Ang kinabuhi sa": {
+      "greedy": "Ang kinabuhi sa mga kapulisan sa mga kapulisan sa kapulisan sa kapulisan sa kapulisan sa kapulisan sa kapulisan sa kapulisan sa kapulisan sa kapulisan .\n\nSi Pangay",
+      "top_k": "Ang kinabuhi sa pag-ilawan sa paghatagan ni Ewghan nga ilang mga kapulisan nga gipasabot sa pag-ilawan sa mga kapulisan sa mga kapulisan sa ikatulod sa pagp",
+      "nucleus": "Ang kinabuhi sa kadtong mga sakop sa ilang bata sa Pisa mao ang mga kaso. Gipahibawon ang lalang sa kaso sa mga bata ug kaso nga kaso nga gipas",
+      "beam": "Ang kinabuhi sa kapulisan sa kapulisan sa kapulisan sa kapulisan sa kapulisan ug kapulisan sa kapulisan ug kapulisan sa kapulisan ug kapulisan ug kapulisan .\n"
+    }
+  },
+  "kv_cache_benchmark": {
+    "Ang mga estudyante sa Cebu": {
+      "cached_s": 1.4275591850280762,
+      "uncached_s": 1.3491616249084473,
+      "speedup": 0.9450827952060796
+    },
+    "Nagsugod na ang": {
+      "cached_s": 1.1443222999572753,
+      "uncached_s": 1.7316514015197755,
+      "speedup": 1.5132549646060631
+    },
+    "Ang kinabuhi sa": {
+      "cached_s": 0.677809190750122,
+      "uncached_s": 0.6927030563354493,
+      "speedup": 1.0219735373739096
+    }
+  }
+}
