@@ -1,0 +1,127 @@
+{
+  "model": "distilgpt2",
+  "tokenizer_fragmentation": [
+    {
+      "word": "maayong",
+      "lang": "Cebuano",
+      "n_tokens": 3,
+      "tokens": [
+        "ma",
+        "ay",
+        "ong"
+      ]
+    },
+    {
+      "word": "morning",
+      "lang": "English",
+      "n_tokens": 1,
+      "tokens": [
+        "morning"
+      ]
+    },
+    {
+      "word": "buntag",
+      "lang": "Cebuano",
+      "n_tokens": 3,
+      "tokens": [
+        "b",
+        "unt",
+        "ag"
+      ]
+    },
+    {
+      "word": "working",
+      "lang": "English",
+      "n_tokens": 1,
+      "tokens": [
+        "working"
+      ]
+    },
+    {
+      "word": "nagbuhat",
+      "lang": "Cebuano",
+      "n_tokens": 4,
+      "tokens": [
+        "n",
+        "ag",
+        "bu",
+        "hat"
+      ]
+    },
+    {
+      "word": "grateful",
+      "lang": "English",
+      "n_tokens": 2,
+      "tokens": [
+        "gr",
+        "ateful"
+      ]
+    },
+    {
+      "word": "salamat",
+      "lang": "Cebuano",
+      "n_tokens": 3,
+      "tokens": [
+        "sal",
+        "am",
+        "at"
+      ]
+    },
+    {
+      "word": "thankful",
+      "lang": "English",
+      "n_tokens": 2,
+      "tokens": [
+        "thank",
+        "ful"
+      ]
+    },
+    {
+      "word": "gikinahanglan",
+      "lang": "Cebuano",
+      "n_tokens": 6,
+      "tokens": [
+        "g",
+        "ik",
+        "in",
+        "ah",
+        "ang",
+        "lan"
+      ]
+    },
+    {
+      "word": "necessary",
+      "lang": "English",
+      "n_tokens": 1,
+      "tokens": [
+        "necessary"
+      ]
+    },
+    {
+      "word": "panimalay",
+      "lang": "Cebuano",
+      "n_tokens": 3,
+      "tokens": [
+        "pan",
+        "imal",
+        "ay"
+      ]
+    },
+    {
+      "word": "household",
+      "lang": "English",
+      "n_tokens": 2,
+      "tokens": [
+        "house",
+        "hold"
+      ]
+    }
+  ],
+  "baseline_generations": {
+    "Ang mga estudyante sa Cebu": "Ang mga estudyante sa Cebu.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "Nagsugod na ang": "Nagsugod na angi ng nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga nga",
+    "Ang kinabuhi sa": "Ang kinabuhi sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kapat sa kap",
+    "Miadto siya sa merkado": "Miadto siya sa merkado.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "Sa matag adlaw ang mga tawo": "Sa matag adlaw ang mga tawo.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  }
+}
