@@ -11,9 +11,9 @@ pip install -r requirements.txt
 5. notebooks/step3_dpo.ipynb
 
 ## Large files (Google Drive)
-- Corpus: [link here]
-- checkpoints/lora_step1/: [link here]
-- checkpoints/dpo_step3/: [link here]
+- Corpus: https://drive.google.com/drive/folders/1bsgwrnwcCYb4pLcWP02r0OJAu51RnBHt?usp=sharing
+- checkpoints/lora_step1/: https://drive.google.com/drive/folders/1bsgwrnwcCYb4pLcWP02r0OJAu51RnBHt?usp=sharing
+- checkpoints/dpo_step3/: https://drive.google.com/drive/folders/1bsgwrnwcCYb4pLcWP02r0OJAu51RnBHt?usp=sharing
 
 ## Canva deck
 [link here]
