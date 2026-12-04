@@ -16,4 +16,4 @@ pip install -r requirements.txt
 - checkpoints/dpo_step3/: https://drive.google.com/drive/folders/1bsgwrnwcCYb4pLcWP02r0OJAu51RnBHt?usp=sharing
 
 ## Canva deck
-[[link here]](https://canva.link/s33273dbfctfbuv)
+- https://canva.link/s33273dbfctfbuv
