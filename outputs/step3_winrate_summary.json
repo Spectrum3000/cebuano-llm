@@ -1,0 +1,16 @@
+{
+  "generic": {
+    "total_votes": 10,
+    "after_dpo_preferred": 3,
+    "before_dpo_preferred": 3,
+    "tie": 4,
+    "win_rate": 0.3
+  },
+  "named_official": {
+    "total_votes": 10,
+    "after_dpo_preferred": 7,
+    "before_dpo_preferred": 1,
+    "tie": 2,
+    "win_rate": 0.7
+  }
+}
